@@ -1,0 +1,28 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+  :root{color-scheme:light dark;--bg:#fbfaff;--ink:#211b33;--soft:#6b6483;--line:#ddd7ee;--brand:#5b3fd6}
+  @media (prefers-color-scheme:dark){:root{--bg:#1a1626;--ink:#f1eefb;--soft:#aaa3c2;--line:#3a3352;--brand:#7c62f0}}
+  body{width:300px;margin:0;font:13px/1.4 system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+  header{display:flex;gap:10px;align-items:center;padding:16px;background:var(--brand);color:#fff}
+  header img{width:36px;height:36px}
+  h1{margin:0;font-size:17px}
+  header p{margin:0;font-size:12px;opacity:.85}
+  main{padding:14px 16px}
+  #name{margin:0 0 12px;padding:8px 10px;border:1px dashed var(--line);border-radius:8px;font:12px ui-monospace,monospace;word-break:break-all}
+  button{width:100%;padding:10px;margin-bottom:8px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--ink);font:600 13px system-ui;cursor:pointer}
+  button:hover:not(:disabled){border-color:var(--brand)}
+  button:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+  button:disabled{opacity:.45;cursor:default}
+  #all{background:var(--brand);border-color:var(--brand);color:#fff;padding:13px}
+  #msg{margin:0;color:var(--soft)}
+</style>
+<header><img src="icon.png" alt=""><div><h1>CodeCrate</h1><p>Pack up your Base44 code</p></div></header>
+<main>
+  <p id="name">Reading file name…</p>
+  <button id="all">Download all files (ZIP)</button>
+  <button id="save">Download this file</button>
+  <button id="clip">Download copied text</button>
+  <p id="msg">In Dashboard → Code, expand all folders first.</p>
+</main>
+<script src="popup.js"></script>

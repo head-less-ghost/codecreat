@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "CodeCrate",
+  "version": "1.4",
+  "description": "Download your Base44 project code as a ZIP or one file at a time.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "downloads",
+    "clipboardRead"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icon.png"
+  },
+  "icons": {
+    "128": "icon.png"
+  }
+}
